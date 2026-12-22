@@ -1,0 +1,40 @@
+
+.tete {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 10px 20px;
+
+}
+#logo {
+    width: 30%;
+    height: auto;
+}
+.gauche {
+    display: flex;
+    justify-content: left;
+    padding: 10px;
+}
+#corps {
+    width: 100%;
+    height: auto;
+}
+nav {
+    display: inline-block;
+    margin: 0 150px;
+
+}
+#droite {
+    justify-self:end;
+}
+a {
+    text-decoration: none;
+    padding: 0 20px;
+}
+.prop {
+    background-color: rgb(8, 8, 182);
+    color: white;
+    padding: 5px;
+    border-radius: 3px;
+}
