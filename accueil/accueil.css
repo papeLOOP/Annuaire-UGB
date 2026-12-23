@@ -3,16 +3,46 @@
     display: flex;
     align-items: center;
     width: 100%;
-    height: 40px;
-    padding: 10px 20px;
+    height: 50px;
+    padding: 20px 20px;
 
 }
 .ugbvie {
     margin-top: 20px;
 }
+h1 {
+    padding: 0%;
+    margin: 0%;
+    font-size:70px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.lien a:hover {
+    background-color: rgba(155, 186, 245, 0.906);
+    border-radius: 10px;
+  padding: 10px;
+}
+.lien a:active {
+    color: gainsboro;
+    background-color: aliceblue;
+}
+.lien a {
+    color: rgb(97, 97, 97);
+    font-family: Arial, Helvetica, sans-serif;
+}
 h2{
     padding: 0%;
     margin: 0%;
+}
+.découv {
+    font-size: 24px;
+}
+span {
+    color: #FFBD51;
+    
+    
+}
+.corps {
+    padding: 40px;
 }
 #vie {
     padding: 0%;
@@ -21,6 +51,23 @@ h2{
 #logo {
     width: 20%;
     height:10%;
+    border-radius: 5%;
+}
+.image {
+    background-image: url("../image/acc2.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: white;
+    padding: 50px 20px;
+}
+#haut {
+    font-family: Arial, Helvetica, sans-serif;
+    border: #E6C9A2 solid 1px;
+    color: #E6C9A2;
+    font-size: 14px;
+    border-radius: 4px;
+   
 }
 .gauche {
     display: flex;
@@ -28,6 +75,7 @@ h2{
     padding: 10px;
 }
 #corps {
+    position: relative;
     width: 100%;
     height: auto;
 }
