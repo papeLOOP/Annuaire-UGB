@@ -10,7 +10,7 @@
 .ugbvie {
     margin-top: 20px;
 }
-h1 {
+h1 { font-weight: bold;
     padding: 0%;
     margin: 0%;
     font-size:70px;
@@ -60,6 +60,7 @@ span {
     height: 400px;
     color: white;
     padding: 50px 20px;
+    margin: 0px;
 }
 #haut {
     font-family: Arial, Helvetica, sans-serif;
@@ -91,9 +92,32 @@ a {
     text-decoration: none;
     padding: 0 20px;
 }
+.search {
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    width: 550px;
+    
+}
+input {
+    flex: 1;
+    font-size: 16px;
+    /* width: 500px; */
+     padding: 14px;
+     border-radius: 8px;
+}
+button {
+    background-color: #030A72;
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+}
 .prop {
     background-color: rgb(8, 8, 182);
     color: white;
     padding: 5px;
     border-radius: 5px;
+}
+body{
+    margin: 0px;
 }
