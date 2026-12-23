@@ -3,13 +3,24 @@
     display: flex;
     align-items: center;
     width: 100%;
-    height: auto;
+    height: 40px;
     padding: 10px 20px;
 
 }
+.ugbvie {
+    margin-top: 20px;
+}
+h2{
+    padding: 0%;
+    margin: 0%;
+}
+#vie {
+    padding: 0%;
+    margin: 0%;
+}
 #logo {
-    width: 30%;
-    height: auto;
+    width: 20%;
+    height:10%;
 }
 .gauche {
     display: flex;
