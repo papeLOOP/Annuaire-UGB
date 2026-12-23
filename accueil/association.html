@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="association.css" />
+    
+
 </head>
 <body>
     <p class="rep"> <span id="tiret">—</span>LE REPERTOIRE</p>
@@ -57,22 +59,15 @@
         </tr>
     </table>
     <span> 12 associations trouvées</span> <br>
-  <button >
-    <div class="ci_ugb"> 
-      <a class="a_ass" ;href=""> 
-        <div>
-           <div class="imass" ><img class="imassg"; src="..\image\logos\caad.svg" /> <br>         Club informatique de l'UGB <br/> 
-            CIUGB<br>
-            <span>Scientifique</span> <span>UFR SAT</span>
-            <br><p>Collectif étudiant orienté algorithmique, programmation système, administration Linux et simulation réseau.</p>
-            <hr>
-            15 nov 2013 120 membres
-        </div> 
-
-        </div>
-      </a>
-
-    </div> </button>
+    <button onclick="ouvrir(2)">
+        <img id="logo-ciugb" alt="logo-ciugb" width="100">
+        <div id="nom-ciugb"></div> <br>
+        <span id="cigle-ciugb"></span> <br>
+        <span id="categorie-ciugb"></span> <span id="ufr-ciugb"></span> <br>
+        <span id="description-ciugb"></span> <br>
+        <hr>
+        <span id="date-ciugb"></span> <span id="nbr-ciugb"> membres</span>
+    </button>
     <button style="background-color: white;">
     <div class="ci_ugb"> 
       <a class="a_ass" ;href=""> 
@@ -314,62 +309,7 @@
       </a>
 
     </div> </button>
-    
-
-    
-        
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <div>
-
-        </div> 
-        <div></div>    
-        <div></div> 
-        <div></div> 
-        <div></div> 
-        <div>
-            
-        </div>
-        <div>
-            
-        </div> 
-        <div>
-            
-        </div> 
-        <div>
-            
-        </div> 
-        <div>
-            
-        </div> 
-        <div>
-            
-        </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  
     <div>
         <span>
             Votre association n'est pas dans l'annuaire?  <br/>
@@ -378,13 +318,10 @@
         <span> 
             <button> Proposer une association</button>
         </span>
-
-            
-
     </div>
 
+<script src="association.js"> </script>
 
-
-
+    
 </body>
 </html>
