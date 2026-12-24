@@ -1,40 +1,130 @@
+h2
+{
+    display: inline-block;
+    text-align: left;
+    font-weight: bold;
+    font-size: 50px;
+
+}
+
+.rep
+{
+    color: #1E4FA3;
+    font-weight: bold;
+}
+
 #tiret
 {
-    color:rgb(196, 176, 47);
-}
-.rep{
-     color : blue;
-     font-weight: bold;
+    color: #DC8100;
+    font-weight: bold;
+    font-size: 30px;
 }
 
-
-.ci_ugb{
-    display:inline-block;
-    width:400px;
-    height: 100px;
-
+.carte
+{
+    font-size: 12px;
 }
-.imassg{
+
+.logo{
+
     width: 50px;
     height: 50px;
     padding:0px;margin:0px;  
-  }    
-.a_ass
-{
-    text-decoration: none;
-}
-.imass
-{
-   
-    position : relative;
-    top : 0px;
-    left : 0px;
-    color:black;
-    background-color: white;
-    
+}  
 
+.nom
+{
+    font-weight: bold;
 }
-button{
-    background-color: white;
-    margin:10px;
+
+.sigle
+{
+    color:navy;
 }
+
+.ufr
+{
+    border-radius: 15px;
+    margin : 5px;
+    padding: 5px;
+    background-color: #EEF1F6;
+}
+.categorieA
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #E0F4F4;
+    color : #1C6267;
+}
+
+.categorieSc
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #E9F1FF;
+    color : #194B99;
+}
+
+.categorieC
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #F1E9FF;
+    color : #6536A2;
+}
+
+.categorieSp
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #F1E9FF;
+    color : #20613F;
+}
+
+.categorieH
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #FCE8EE;
+    color : #963352;
+}
+
+.categorieR
+{
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #FFF0DB;
+    color : #805014;
+}
+
+.description,.date_membre
+{
+    width: 100%;
+    color: gray;
+}
+
+.bouton
+{
+    border: 1px solid gray;
+    border-radius: 15px;
+    border-color: gray;
+    height: 100%;
+    width: 30%;
+    margin : 5px;
+    background-color : white;
+}
+
+.fleche
+{
+    display: inline-block;
+    text-align: right;
+}
+
+.membre,.date
+{
+    display: inline-block;
+    padding: 5px;
+    margin: 5px;
+}
+
+

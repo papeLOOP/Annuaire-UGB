@@ -2,9 +2,9 @@
   {
     "nom": "Fédération des Amicales d'Étudiants de Saint-Louis",
     "sigle": "FAMES",
-    "categorie": "amicale",
+    "categorie": "Amicale",
     "ufr": "Toutes UFR / Campus UGB",
-    "description": "Structure fédératrice réunissant les amicales des UFR et instituts de l'Université Gaston Berger.",
+    "description": "Structure fédératrice réunissant les Amicales des UFR et instituts de l'Université Gaston Berger.",
     "activites_principales": [
       "Coordination de la vie estudiantine",
       "Cleaning Day sur le campus",
@@ -21,13 +21,13 @@
       "facebook": "https://facebook.com/fames.ugb",
       "linkedin": "https://linkedin.com/company/fames-ugb"
     },
-    "logo": "assets/logos/fames.png",
+    "logo": "../image/logos/fames.png",
     "statut": "Validée"
   },
   {
     "nom": "Amicale des Étudiants de l'UFR SAT",
     "sigle": "AMESAT",
-    "categorie": "amicale",
+    "categorie": "Amicale",
     "ufr": "UFR SAT",
     "description": "Amicale dédiée à l'accueil, l'orientation et l'accompagnement des étudiants en sciences appliquées et technologies.",
     "activites_principales": [ 
@@ -45,13 +45,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/amesat.ugb"
     },
-    "logo": "assets/logos/amesat.png",
+    "logo": "../image/logos/amesat.png",
     "statut": "Validée"
   },
   {
     "nom": "Club Informatique et Réseaux de Sanar",
     "sigle": "CI-UGB",
-    "categorie": "scientifique",
+    "categorie": "Scientifique",
     "ufr": "UFR SAT",
     "description": "Collectif étudiant orienté algorithmique, programmation système, administration Linux et simulation réseau.",
     "activites_principales": [
@@ -70,13 +70,13 @@
       "github": "https://github.com/cirs-ugb",
       "linkedin": "https://linkedin.com/company/cirs-ugb"
     },
-    "logo": "../image/logos/acc2.jpg",
+    "logo": "../image/logos/aefd-ifod.svg",
     "statut": "Validée"
   },
   {
     "nom": "Cercle des Mathématiques Appliquées de l'UGB",
     "sigle": "CMA-UGB",
-    "categorie": "scientifique",
+    "categorie": "Scientifique",
     "ufr": "UFR SAT",
     "description": "Association de réflexion sur l'analyse numérique, l'optimisation et la modélisation statistique.",
     "activites_principales": [
@@ -94,13 +94,13 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/cma-ugb"
     },
-    "logo": "assets/logos/cma-ugb.png",
+    "logo": "../image/logos/cma-ugb.png",
     "statut": "Validée"
   },
   {
     "nom": "Collectif Génie Logiciel et Ingénierie IPSL",
     "sigle": "GLII-IPSL",
-    "categorie": "scientifique",
+    "categorie": "Scientifique",
     "ufr": "IPSL",
     "description": "Association des élèves ingénieurs axée sur le développement logiciel, l'IoT et l'entrepreneuriat technique.",
     "activites_principales": [
@@ -119,13 +119,13 @@
       "github": "https://github.com/glii-ipsl",
       "facebook": "https://facebook.com/glii.ipsl"
     },
-    "logo": "assets/logos/glii-ipsl.png",
+    "logo": "../image/logos/glii-ipsl.png",
     "statut": "Validée"
   },
   {
     "nom": "Amicale des Étudiants en Sciences de la Santé",
     "sigle": "AME-2S",
-    "categorie": "amicale",
+    "categorie": "Amicale",
     "ufr": "UFR 2S",
     "description": "Structure d'entraide académique et d'encadrement des étudiants en médecine et sciences de la santé.",
     "activites_principales": [
@@ -143,13 +143,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/aess2s.ugb"
     },
-    "logo": "assets/logos/aess-2s.png",
+    "logo": "../image/logos/aess-2s.png",
     "statut": "Validée"
   },
   {
     "nom": "Caravane Santé Publique du Fleuve",
     "sigle": "CSPF",
-    "categorie": "humanitaire",
+    "categorie": "Humanitaire",
     "ufr": "UFR 2S",
     "description": "Initiative étudiante de prévention sanitaire, dépistage et sensibilisation dans les quartiers et villages.",
     "activites_principales": [
@@ -167,13 +167,13 @@
     "reseaux_sociaux": {
       "instagram": "https://instagram.com/cspf.ugb"
     },
-    "logo": "assets/logos/cspf.png",
+    "logo": "../image/logos/cspf.png",
     "statut": "Validée"
   },
   {
     "nom": "Amicale Juridique et Politique de Gaston Berger",
     "sigle": "AJP-SJP",
-    "categorie": "amicale",
+    "categorie": "Amicale",
     "ufr": "UFR SJP",
     "description": "Amicale des étudiants en droit et science politique favorisant le débat citoyen et la réussite universitaire.",
     "activites_principales": [
@@ -184,6 +184,9 @@
     "date_creation": "2004-02-14",
     "nombre_membres": 276,
     "responsable": {
+
+
+
       "nom": "Bureau AJP",
       "email": "ajp.sjp@ugb.edu.sn",
       "telephone": "+221 77 518 64 29"
@@ -191,15 +194,15 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/ajp.sjp.ugb"
     },
-    "logo": "assets/logos/ajp-sjp.png",
+    "logo": "../image/logos/ajp-sjp.png",
     "statut": "Validée"
   },
   {
     "nom": "Club Lettres, Arts et Scène de Sanar",
     "sigle": "CLASS",
-    "categorie": "culturelle",
+    "categorie": "Culturelle",
     "ufr": "UFR LSH",
-    "description": "Espace de création littéraire, théâtre, poésie et médiation culturelle sur le campus.",
+    "description": "Espace de création littéraire, théâtre, poésie et médiation Culturelle sur le campus.",
     "activites_principales": [
       "Soirées lecture et slam",
       "Ateliers d'écriture créative",
@@ -216,13 +219,13 @@
       "instagram": "https://instagram.com/class.ugb",
       "facebook": "https://facebook.com/class.lsh.ugb"
     },
-    "logo": "assets/logos/class.png",
+    "logo": "../image/logos/class.png",
     "statut": "Validée"
   },
   {
     "nom": "Cercle des Civilisations et Patrimoine du Ndar",
     "sigle": "CCPN",
-    "categorie": "culturelle",
+    "categorie": "Culturelle",
     "ufr": "UFR CRAC",
     "description": "Association dédiée à la valorisation des arts, langues, communications et patrimoines de Saint-Louis.",
     "activites_principales": [
@@ -240,13 +243,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/ccpn.crac.ugb"
     },
-    "logo": "assets/logos/ccpn.png",
+    "logo": "../image/logos/ccpn.png",
     "statut": "Validée"
   },
   {
     "nom": "Junior Conseil Économie et Gestion UGB",
     "sigle": "JCEG",
-    "categorie": "scientifique",
+    "categorie": "Scientifique",
     "ufr": "UFR SEG",
     "description": "Association d'initiation à l'analyse économique, la gestion de projet et la finance étudiante.",
     "activites_principales": [
@@ -264,15 +267,15 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/jceg-ugb"
     },
-    "logo": "assets/logos/jceg.png",
+    "logo": "../image/logos/jceg.png",
     "statut": "Validée"
   },
   {
     "nom": "Club Multisports et Athlétisme SEFS",
     "sigle": "CMAS",
-    "categorie": "sportive",
+    "categorie": "Sportive",
     "ufr": "UFR SEFS",
-    "description": "Association sportive encadrant les tournois inter-villages et la pratique physique sur le complexe sportif.",
+    "description": "Association Sportive encadrant les tournois inter-villages et la pratique physique sur le complexe sportif.",
     "activites_principales": [
       "Championnats inter-UFR",
       "Séances de préparation physique",
@@ -288,13 +291,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/cmas.sefs.ugb"
     },
-    "logo": "assets/logos/cmas.png",
+    "logo": "../image/logos/cmas.png",
     "statut": "Validée"
   },
   {
     "nom": "Collectif Agro-Écologie et Aquaculture du Delta",
     "sigle": "CAAD",
-    "categorie": "scientifique",
+    "categorie": "Scientifique",
     "ufr": "UFR S2ATA",
     "description": "Groupe d'étudiants engagé dans l'agronomie durable, l'halieutique et les technologies alimentaires.",
     "activites_principales": [
@@ -312,13 +315,13 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/caad-ugb"
     },
-    "logo": "assets/logos/caad.png",
+    "logo": "../image/logos/caad.png",
     "statut": "Validée"
   },
   {
     "nom": "Association Solidarité Villages et Campus",
     "sigle": "ASVC",
-    "categorie": "humanitaire",
+    "categorie": "Humanitaire",
     "ufr": "Toutes UFR / Campus UGB",
     "description": "Réseau d'entraide sociale, soutien scolaire et collecte de fournitures pour les élèves des environs.",
     "activites_principales": [
@@ -336,13 +339,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/asvc.ugb"
     },
-    "logo": "assets/logos/asvc.png",
+    "logo": "../image/logos/asvc.png",
     "statut": "Validée"
   },
   {
     "nom": "Cercle d'Études et de Dialogue Spirituel de Sanar",
     "sigle": "CEDS",
-    "categorie": "religieuse",
+    "categorie": "Religieuse",
     "ufr": "Toutes UFR / Campus UGB",
     "description": "Cadre d'échange éthique, de conférences spirituelles et de cohésion fraternelle entre étudiants.",
     "activites_principales": [
@@ -360,13 +363,13 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/ceds.sanar"
     },
-    "logo": "assets/logos/ceds.png",
+    "logo": "../image/logos/ceds.png",
     "statut": "Validée"
   },
   {
     "nom": "Amicale des Étudiants en Formation à Distance",
     "sigle": "AEFD-IFOD",
-    "categorie": "amicale",
+    "categorie": "Amicale",
     "ufr": "IFOD",
     "description": "Association de liaison et d'entraide pour les apprenants inscrits en formation ouverte et à distance.",
     "activites_principales": [
@@ -384,7 +387,7 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/aefd-ifod"
     },
-    "logo": "assets/logos/aefd-ifod.png",
+    "logo": "../image/logos/aefd-ifod.png",
     "statut": "Validée"
   }
 ]
