@@ -45,7 +45,7 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/amesat.ugb"
     },
-    "logo": "../image/logos/amesat.png",
+    "logo": "../image/logos/sat.png",
     "statut": "Validée"
   },
   {
@@ -70,7 +70,7 @@
       "github": "https://github.com/cirs-ugb",
       "linkedin": "https://linkedin.com/company/cirs-ugb"
     },
-    "logo": "../image/logos/aefd-ifod.svg",
+    "logo": "../image/logos/clubInfo.png",
     "statut": "Validée"
   },
   {
@@ -94,7 +94,7 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/cma-ugb"
     },
-    "logo": "../image/logos/cma-ugb.png",
+    "logo": "../image/logos/clubmat.png",
     "statut": "Validée"
   },
   {
@@ -119,7 +119,7 @@
       "github": "https://github.com/glii-ipsl",
       "facebook": "https://facebook.com/glii.ipsl"
     },
-    "logo": "../image/logos/glii-ipsl.png",
+    "logo": "../image/logos/ipsl.png",
     "statut": "Validée"
   },
   {
@@ -194,7 +194,7 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/ajp.sjp.ugb"
     },
-    "logo": "../image/logos/ajp-sjp.png",
+    "logo": "../image/logos/sjp.png",
     "statut": "Validée"
   },
   {
@@ -219,7 +219,7 @@
       "instagram": "https://instagram.com/class.ugb",
       "facebook": "https://facebook.com/class.lsh.ugb"
     },
-    "logo": "../image/logos/class.png",
+    "logo": "../image/logos/lsh.png",
     "statut": "Validée"
   },
   {
@@ -247,10 +247,10 @@
     "statut": "Validée"
   },
   {
-    "nom": "Junior Conseil Économie et Gestion UGB",
-    "sigle": "JCEG",
-    "categorie": "Scientifique",
-    "ufr": "UFR SEG",
+    "nom": "Commission Sociale",
+    "sigle": "COM-SOC",
+    "categorie": "Humanitaire",
+    "ufr": "Toutes UFR / Campus UGB",
     "description": "Association d'initiation à l'analyse économique, la gestion de projet et la finance étudiante.",
     "activites_principales": [
       "Ateliers Excel et comptabilité",
@@ -267,7 +267,7 @@
     "reseaux_sociaux": {
       "linkedin": "https://linkedin.com/company/jceg-ugb"
     },
-    "logo": "../image/logos/jceg.png",
+    "logo": "../image/logos/seg.png",
     "statut": "Validée"
   },
   {
@@ -363,7 +363,7 @@
     "reseaux_sociaux": {
       "facebook": "https://facebook.com/ceds.sanar"
     },
-    "logo": "../image/logos/ceds.png",
+    "logo": "../image/logos/Gmosquee.png",
     "statut": "Validée"
   },
   {
