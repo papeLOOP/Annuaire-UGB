@@ -120,11 +120,19 @@ async function ouvrir(Gc){
     c.textContent = carte.categorie;
     u.className = "u2";
     u.textContent = carte.ufr;
+    d.className = "d2";
+    d.textcontent = carte.date_creation;
+    m.className = "m2";
+    m.textContent = carte.nombre_membres;
+    propos.className = "propos2";
+    propos.textContent = carte.description;
     fenetre.showModal();
 
 
     
 }
+
+
 
 
 
