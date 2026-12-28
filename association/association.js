@@ -1,24 +1,4 @@
 
-/*  async function ouvrir(num)
-{
-    const rep = await fetch("association.json");
-    const liste = await rep.json();
-    const club = liste[num];
-
-    document.getElementById("logo-ciugb").src = club.logo;
-    document.getElementById("nom-ciugb").textContent = club.nom;
-    document.getElementById("cigle-ciugb").textContent=club.sigle;
-    document.getElementById("categorie-ciugb").textContent=club.categorie;
-    document.getElementById("ufr-ciugb").textContent=club.ufr;
-    document.getElementById("description-ciugb").textContent=club.description;
-    document.getElementById("date-ciugb").textContent=club.date_creation;
-    document.getElementById("nbr-ciugb").textContent=club.nombre_membres;
-}
-
-ouvrir(0);
-ouvrir(1);
-ouvrir(2);
-*/
 const compt = document.getElementById("compteur");
 const liste_cartes = document.getElementById("association");
 async function chargerAsso(){
@@ -104,9 +84,48 @@ async function affichage(liste_association)
         carte.appendChild(hori);
         carte.appendChild(date_membre);
         bouton.appendChild(carte);
+        bouton.onclick= "ouvrir(1)";
         liste_cartes.appendChild(bouton);
 
     }
 }
 
 chargerAsso();
+
+
+const grande_carte = document.getElementById("fenetre");
+async function ouvrir(Gc){
+    const r= await fetch("association.json");
+    const liste = await r.json();
+    const carte = liste[Gc];
+    logo2.className = "logo2";
+    logo2.src = carte.logo;
+    logo2.alt = "logo de " + carte.nom;
+    nom2.className = "nom2";
+    nom2.textContent = carte.nom;
+    sigle2.className = "sigle2";
+    sigle2.textContent = carte.sigle;
+    if(carte.categorie=="Amicale")
+            c.className = "categorie" + "A2";
+        if(carte.categorie=="Scientifique")
+           c.className = "categorie" + "Sc2";
+        if(carte.categorie=="Culturelle")
+            c.className = "categorie" + "C2";
+        if(carte.categorie=="Sportive")
+           c.className = "categorie" + "Sp2";
+        if(carte.categorie=="Religieuse")
+            c.className = "categorie" + "R2";
+        if(carte.categorie=="Humanitaire")
+            c.className = "categorie" + "H2";
+    c.textContent = carte.categorie;
+    u.className = "u2";
+    u.textContent = carte.ufr;
+    fenetre.showModal();
+
+
+    
+}
+
+
+
+
