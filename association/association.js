@@ -84,7 +84,7 @@ async function affichage(liste_association)
         carte.appendChild(hori);
         carte.appendChild(date_membre);
         bouton.appendChild(carte);
-        bouton.onclick= "ouvrir(1)";
+        bouton.onclick= function(){ouvrir(i)};
         liste_cartes.appendChild(bouton);
 
     }
