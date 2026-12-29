@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: #17243d;
+}
+
+.conteneur{ 
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 20px;
+}
+
+.retour{
+    color: #1d4576;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.retour:hover{
+    color: #0750a0;
+}
+
+.intro{
+    margin: 35px 0 32px;
+}
+
+.soustitre{
+    font-size: 14px;
+    color: #1d4576;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.intro h1{
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+.intro p{
+    color: #4a5368;
+    line-height: 1.6;
+}
+
+.Cform {
+    background: #fff;
+    border: 1px solid #e3e6ec;
+    border-radius: 16px;
+   padding: 28px;
+} 
+
+
+#formAsso{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 25px;
+}
+
+.champ{
+    margin-bottom: 24px;
+}
+
+.champ label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+
+.champ input, .champ select, .champ textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #d5d9e2;
+    border-radius: 10px;
+    background-color: white;
+    font: inherit;
+}
+
+.champ input,
+.champ select {
+    height: 50px;
+}
+
+.champ textarea {
+   min-height: 180px;
+    resize: vertical;
+}
+
+.descrip{
+    grid-column: 1 / -1;
+}
+
+
+
+.compteur {
+    text-align: right;
+    color: #5b6478;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#formAsso hr {
+    border: none;
+    border-top: 1px solid #e3e6ec;
+    margin-bottom: 24px;
+    margin: 8px 0 28px;
+}
+
+.basForm{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.basForm p{
+    color: #4a5368;
+}
+
+.basForm .btnsubmit{
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 28px;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.obligatoire {
+    color: #555e6c;
+    font-size: 14px;
+}
+
+.btnsubmit {
+    padding: 15px 23px;
+    border: none;
+    border-radius: 9px;
+    background-color: #0750a0;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btnsubmit:hover {
+    background-color: #063d7a;
+}
+
+@media (max-width: 520px){
+    .basForm{
+        flex-direction: column;
+        align-items: stretch;
+    }
+   .basForm .btnsubmit {
+        justify-content: center;
+    }
+}
+
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    .conteneur {
+        padding: 35px 25px 45px;
+    }
+
+    .intro h1 {
+        font-size: 35px;
+    }
+
+    #formAsso {
+        gap: 20px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .conteneur {
+        padding: 25px 18px 40px;
+    }
+
+    .retour {
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+    .intro {
+        margin-bottom: 25px;
+    }
+
+    .soustitre {
+        font-size: 13px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .intro p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .Cform {
+        padding-top: 25px;
+    }
+
+     #formAsso {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .champ:has(#descr) {
+        grid-column: auto;
+    }
+
+    .champ input,
+    .champ select,
+    .champ textarea {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    #formAsso hr {
+        margin-top: 5px;
+    }
+
+    .obligatoire {
+        font-size: 13px;
+    }
+
+    .btnsubmit {
+        justify-self: stretch;
+        width: 100%;
+        padding: 15px;
+    }
+}
+
