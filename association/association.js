@@ -121,16 +121,34 @@ async function ouvrir(Gc){
     u.className = "u2";
     u.textContent = carte.ufr;
     d.className = "d2";
-    d.textcontent = carte.date_creation;
+    d.textContent = "Créée le " + carte.date_creation;
     m.className = "m2";
-    m.textContent = carte.nombre_membres;
+    m.textContent = carte.nombre_membres + " membres ";
     propos.className = "propos2";
     propos.textContent = carte.description;
+    li1.textContent = carte.activites_principales [0];
+     li2.textContent = carte.activites_principales [1];
+      li3.textContent = carte.activites_principales [2];
+    cr.textContent = carte.responsable.nom; 
+    emailcr.href =  carte.responsable.email;
+    emailcr.textContent = carte.responsable.email;
+    numcr.href = carte.responsable.telephone;
+    numcr.textContent = carte.responsable.telephone;
+    reseau1.href = carte.reseaux_sociaux.facebook;
+    reseau1.textContent ="facebook";
+    reseau2.href = carte.reseaux_sociaux.linkedin;
+    reseau2.textContent = "linkedin";
+    reseau3.href= carte.reseaux_sociaux.github;
+    reseau3.textContent = "github";
+    reseau4.href = carte.reseaux_sociaux.instagram;
+    reseau4.textContent ="instagram";
     fenetre.showModal();
 
 
     
 }
+
+
 
 
 

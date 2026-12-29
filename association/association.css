@@ -35,24 +35,25 @@ h2
     padding:0px;margin:0px;  
 }  
 
-.nom
+.nom,#nom2
 {
     font-weight: bold;
+    margin: 5px;
 }
 
-.sigle
+.sigle,#sigle2
 {
     color:navy;
 }
 
-.ufr
+.ufr,#u,#dm
 {
     border-radius: 15px;
     margin : 5px;
     padding: 5px;
     background-color: #EEF1F6;
 }
-.categorieA
+.categorieA,.categorieA2
 {
     border-radius: 15px;
     padding: 5px;
@@ -60,7 +61,7 @@ h2
     color : #1C6267;
 }
 
-.categorieSc
+.categorieSc,.categorieSc2
 {
     border-radius: 15px;
     padding: 5px;
@@ -68,7 +69,7 @@ h2
     color : #194B99;
 }
 
-.categorieC
+.categorieC,.categorieC2
 {
     border-radius: 15px;
     padding: 5px;
@@ -76,7 +77,7 @@ h2
     color : #6536A2;
 }
 
-.categorieSp
+.categorieSp,.categorieSp2
 {
     border-radius: 15px;
     padding: 5px;
@@ -84,7 +85,7 @@ h2
     color : #20613F;
 }
 
-.categorieH
+.categorieH,.categorieH2
 {
     border-radius: 15px;
     padding: 5px;
@@ -92,7 +93,7 @@ h2
     color : #963352;
 }
 
-.categorieR
+.categorieR,.categorieR2
 {
     border-radius: 15px;
     padding: 5px;
@@ -100,7 +101,7 @@ h2
     color : #805014;
 }
 
-.description,.date_membre
+.description,.date_membre,#dm
 {
     width: 100%;
     color: gray;
@@ -128,6 +129,35 @@ h2
     display: inline-block;
     padding: 5px;
     margin: 5px;
+}
+
+#logo2
+{
+    border : 1px solid gray;
+    background-color: rgb(244, 242, 242);
+    border-radius: 20px;
+    width: 50px;
+    height: 50px;
+    padding:0px;margin:0px;
+    float : left;
+
+}
+
+#fenetre{
+
+         border-radius: 50px;
+         border : 1px solid gray;
+         padding: 3%;
+         font-size: 20px;
+
+
+}
+
+#trait{
+
+    border : 1px solid gray;
+    border-radius: 20px;
+    padding: 3%;
 }
 
 
