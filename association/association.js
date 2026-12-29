@@ -118,6 +118,7 @@ async function ouvrir(Gc){
         if(carte.categorie=="Humanitaire")
             c.className = "categorie" + "H2";
     c.textContent = carte.categorie;
+    //dm.className = c.className;
     u.className = "u2";
     u.textContent = carte.ufr;
     d.className = "d2";
