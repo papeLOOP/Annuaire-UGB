@@ -29,7 +29,7 @@
     "sigle": "AMESAT",
     "categorie": "Amicale",
     "ufr": "UFR SAT",
-    "description": "Amicale dédiée à l'accueil, l'orientation et l'accompagnement des étudiants en sciences appliquées et technologies.",
+    "description": "L’amicale rassemble les étudiants de l’UFR SAT et favorise l’entraide, l’intégration et la réussite académique. L’association accueille les étudiants qui souhaitent s’impliquer dans la vie du campus de Sanar, qu’ils débutent ou aient déjà de l’expérience. Contactez l’équipe pour connaître les prochaines rencontres et les modalités d’adhésion.",
     "activites_principales": [ 
       "Accueil des nouveaux bacheliers",
       "Tutorat en mathématiques et informatique",
@@ -53,7 +53,7 @@
     "sigle": "CI-UGB",
     "categorie": "Scientifique",
     "ufr": "UFR SAT",
-    "description": "Collectif étudiant orienté algorithmique, programmation système, administration Linux et simulation réseau.",
+    "description": "Un espace pour découvrir le numérique, apprendre à coder et réaliser des projets technologiques ensemble. L’association accueille les étudiants qui souhaitent s’impliquer dans la vie du campus de Sanar, qu’ils débutent ou aient déjà de l’expérience. Contactez l’équipe pour connaître les prochaines rencontres et les modalités d’adhésion.",
     "activites_principales": [
       "Ateliers C, C++, Lisp et Git",
       "TP partagés GNS3 et VirtualBox",
