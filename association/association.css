@@ -172,4 +172,13 @@ h2
     background-color: #1E4FA3;
 }
 
+.bouton, #association, .carte
+{
+    width : 400 px;
+    height : 400 px;
+    font-weight: 400 px;
+    padding: 40 px;
+
+}
+
 
