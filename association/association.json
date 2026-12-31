@@ -4,7 +4,7 @@
     "sigle": "FAMES",
     "categorie": "Amicale",
     "ufr": "Toutes UFR / Campus UGB",
-    "description": "Structure fédératrice réunissant les Amicales des UFR et instituts de l'Université Gaston Berger.",
+    "description": "La Fédération des Amicales d'Étudiants de Saint-Louis (FAMES) constitue un cadre de coordination et de représentation des différentes amicales de l'Université Gaston Berger. Elle œuvre à renforcer la concertation entre les associations étudiantes, à favoriser le dialogue avec les acteurs de l'université et à contribuer à l'amélioration des conditions de vie sur le campus. À travers ses initiatives citoyennes, ses actions de médiation et ses activités collectives, elle encourage la participation des étudiants et le développement d'un environnement universitaire solidaire et dynamique.",
     "activites_principales": [
       "Coordination de la vie estudiantine",
       "Cleaning Day sur le campus",
@@ -78,7 +78,7 @@
     "sigle": "CMA-UGB",
     "categorie": "Scientifique",
     "ufr": "UFR SAT",
-    "description": "Association de réflexion sur l'analyse numérique, l'optimisation et la modélisation statistique.",
+    "description": "Le Cercle des Mathématiques Appliquées de l'UGB rassemble les étudiants qui souhaitent approfondir leurs connaissances en mathématiques et découvrir leurs applications dans différents domaines scientifiques. Il propose un cadre d'échange et de travail autour de l'analyse numérique, de l'optimisation et de la modélisation statistique. L'association encourage la réflexion, le raisonnement logique et le partage de connaissances à travers des séances d'exercices, des initiations à des outils informatiques et des activités de préparation académique.",
     "activites_principales": [
       "Séminaires d'exercices corrigés",
       "Initiation à Scilab et Python",
@@ -102,7 +102,7 @@
     "sigle": "GLII-IPSL",
     "categorie": "Scientifique",
     "ufr": "IPSL",
-    "description": "Association des élèves ingénieurs axée sur le développement logiciel, l'IoT et l'entrepreneuriat technique.",
+    "description": "Le Collectif Génie Logiciel et Ingénierie IPSL réunit les élèves ingénieurs intéressés par la conception de solutions informatiques et le développement de projets technologiques. Il favorise l'apprentissage collaboratif, le partage d'expériences et la mise en pratique des connaissances acquises en formation, notamment dans le développement logiciel, l'Internet des objets et l'entrepreneuriat technique. Ses activités permettent aux membres de renforcer leurs compétences, de découvrir les méthodes de travail en équipe et de mieux se préparer aux réalités du monde professionnel.",
     "activites_principales": [
       "Revues de code et architecture",
       "Prototypage électronique",
@@ -127,7 +127,7 @@
     "sigle": "AME-2S",
     "categorie": "Amicale",
     "ufr": "UFR 2S",
-    "description": "Structure d'entraide académique et d'encadrement des étudiants en médecine et sciences de la santé.",
+    "description": "L'Amicale des Étudiants en Sciences de la Santé rassemble les étudiants de l'UFR 2S autour de l'entraide, de l'accompagnement académique et de la vie estudiantine. Elle offre un cadre d'échange permettant aux différentes promotions de partager leurs expériences, de s'entraider dans leurs apprentissages et de faciliter l'intégration des nouveaux étudiants. À travers ses groupes de révision, ses activités d'orientation et ses rencontres, l'amicale contribue à créer une communauté étudiante solidaire et engagée dans la réussite de chacun.",
     "activites_principales": [
       "Groupes de révision clinique",
       "Orientation stages hospitaliers",
@@ -151,7 +151,7 @@
     "sigle": "CSPF",
     "categorie": "Humanitaire",
     "ufr": "UFR 2S",
-    "description": "Initiative étudiante de prévention sanitaire, dépistage et sensibilisation dans les quartiers et villages.",
+    "description": "La Caravane Santé Publique du Fleuve est une initiative étudiante qui s'engage dans la promotion de la santé et la sensibilisation des populations aux questions sanitaires. Elle encourage la participation des étudiants à des actions de prévention et de solidarité, en lien avec les besoins des quartiers et des villages environnants. Ses activités visent à diffuser des informations utiles sur l'hygiène et la santé, à soutenir des initiatives de dépistage encadrées et à mobiliser des ressources au profit des structures et des communautés qui en ont besoin.",
     "activites_principales": [
       "Campagnes de sensibilisation hygiène",
       "Dépistages encadrés",
@@ -175,7 +175,7 @@
     "sigle": "AJP-SJP",
     "categorie": "Amicale",
     "ufr": "UFR SJP",
-    "description": "Amicale des étudiants en droit et science politique favorisant le débat citoyen et la réussite universitaire.",
+    "description": "L'Amicale Juridique et Politique de Gaston Berger rassemble les étudiants en droit et en science politique dans un cadre consacré à l'entraide universitaire, à la réflexion et au débat citoyen. Elle encourage ses membres à approfondir leurs connaissances, à développer leur esprit critique et à mieux maîtriser les méthodes de travail propres à leurs disciplines. Grâce à ses activités de plaidoirie, à ses ressources méthodologiques et à ses rencontres thématiques, elle participe à l'animation intellectuelle de l'UFR SJP et à la valorisation des compétences de ses étudiants.",
     "activites_principales": [
       "Concours de plaidoirie",
       "Fiches méthodologiques TD",
@@ -202,7 +202,7 @@
     "sigle": "CLASS",
     "categorie": "Culturelle",
     "ufr": "UFR LSH",
-    "description": "Espace de création littéraire, théâtre, poésie et médiation Culturelle sur le campus.",
+    "description": "Le Club Lettres, Arts et Scène de Sanar est un espace d'expression et de créativité ouvert aux étudiants passionnés par la littérature, les arts et les pratiques scéniques. Il favorise la découverte des talents, le partage d'idées et la rencontre entre différentes formes d'expression culturelle. À travers ses activités de lecture, d'écriture, de poésie et de théâtre, le club contribue à enrichir la vie culturelle du campus et permet aux étudiants de développer leur imagination, leur aisance à l'oral et leur sens de la création collective.",
     "activites_principales": [
       "Soirées lecture et slam",
       "Ateliers d'écriture créative",
@@ -227,7 +227,7 @@
     "sigle": "CCPN",
     "categorie": "Culturelle",
     "ufr": "UFR CRAC",
-    "description": "Association dédiée à la valorisation des arts, langues, communications et patrimoines de Saint-Louis.",
+    "description": "Le Cercle des Civilisations et Patrimoine du Ndar œuvre à faire connaître et à valoriser les richesses culturelles, historiques et patrimoniales de Saint-Louis et de sa région. Il rassemble des étudiants intéressés par les arts, les langues, la communication et la mémoire collective. L'association constitue un cadre de découverte, de recherche et de partage autour du patrimoine local, notamment grâce à des expositions, des conférences et des productions audiovisuelles. Elle encourage ainsi les étudiants à s'intéresser à leur environnement culturel et à contribuer à sa transmission.",
     "activites_principales": [
       "Expositions photographiques",
       "Conférences sur le patrimoine",
@@ -251,7 +251,7 @@
     "sigle": "COM-SOC",
     "categorie": "Humanitaire",
     "ufr": "Toutes UFR / Campus UGB",
-    "description": "Association d'initiation à l'analyse économique, la gestion de projet et la finance étudiante.",
+    "description": "La Commission Sociale propose un cadre d'initiation et d'échange autour de l'analyse économique, de la gestion de projet et de la finance étudiante. Elle permet aux étudiants de découvrir des notions pratiques liées à l'organisation, à la gestion des ressources et au fonctionnement des activités économiques. À travers des ateliers, des mises en situation et des rencontres consacrées aux métiers, elle encourage le développement de compétences utiles à la vie universitaire et à la préparation de projets personnels ou collectifs.",
     "activites_principales": [
       "Ateliers Excel et comptabilité",
       "Simulations d'entreprise",
@@ -275,7 +275,7 @@
     "sigle": "CMAS",
     "categorie": "Sportive",
     "ufr": "UFR SEFS",
-    "description": "Association Sportive encadrant les tournois inter-villages et la pratique physique sur le complexe sportif.",
+    "description": "Le Club Multisports et Athlétisme SEFS rassemble les étudiants qui souhaitent pratiquer une activité physique, développer leurs aptitudes sportives et participer à l'animation de la vie universitaire. Il encourage l'esprit d'équipe, le respect, la discipline et le dépassement de soi dans un cadre collectif. Grâce à l'organisation de compétitions inter-UFR, de séances de préparation physique et d'événements sportifs, le club contribue à promouvoir le sport sur le campus et à favoriser les rencontres entre étudiants de différentes formations.",
     "activites_principales": [
       "Championnats inter-UFR",
       "Séances de préparation physique",
@@ -299,7 +299,7 @@
     "sigle": "CAAD",
     "categorie": "Scientifique",
     "ufr": "UFR S2ATA",
-    "description": "Groupe d'étudiants engagé dans l'agronomie durable, l'halieutique et les technologies alimentaires.",
+    "description": "Le Collectif Agro-Écologie et Aquaculture du Delta réunit des étudiants intéressés par les enjeux de l'agriculture durable, des ressources aquatiques et des technologies alimentaires. Il favorise les échanges entre les connaissances enseignées à l'université et les réalités du terrain, en accordant une attention particulière aux problématiques du delta du fleuve Sénégal. Ses activités permettent aux membres de découvrir des pratiques et des solutions liées à la gestion des sols et de l'eau, à l'aquaculture et à la transformation locale des produits.",
     "activites_principales": [
       "Sorties terrain dans le delta",
       "Sensibilisation aux sols et à l'eau",
@@ -319,11 +319,11 @@
     "statut": "Validée"
   },
   {
-    "nom": "Association Solidarité Villages et Campus",
-    "sigle": "ASVC",
+    "nom": "Association Solidarité du Campus",
+    "sigle": "ASC_UGB",
     "categorie": "Humanitaire",
     "ufr": "Toutes UFR / Campus UGB",
-    "description": "Réseau d'entraide sociale, soutien scolaire et collecte de fournitures pour les élèves des environs.",
+    "description": "L'Association Solidarité Villages et Campus développe des initiatives d'entraide entre les étudiants de l'UGB et les communautés environnantes. Elle encourage l'engagement citoyen et la solidarité à travers des actions destinées à accompagner les élèves, à faciliter l'accès aux fournitures scolaires et à soutenir les personnes qui en ont besoin. Ses activités de soutien scolaire, de collecte et de mobilisation permettent aux étudiants de mettre leurs compétences et leur disponibilité au service de la communauté, tout en renforçant les liens entre l'université et son environnement.",
     "activites_principales": [
       "Soutien scolaire CEM et lycées",
       "Collecte de livres et vêtements",
@@ -347,7 +347,7 @@
     "sigle": "CEDS",
     "categorie": "Religieuse",
     "ufr": "Toutes UFR / Campus UGB",
-    "description": "Cadre d'échange éthique, de conférences spirituelles et de cohésion fraternelle entre étudiants.",
+    "description": "Le Cercle d'Études et de Dialogue Spirituel de Sanar est un cadre de rencontre et de réflexion consacré aux valeurs éthiques, à la spiritualité et au vivre-ensemble au sein de l'UGB. Il rassemble les étudiants qui souhaitent échanger dans un esprit de respect, d'écoute et de fraternité. À travers ses conférences, ses cercles de lecture et ses actions de solidarité, le cercle encourage le dialogue, la paix et la responsabilité individuelle et collective, tout en contribuant à la cohésion de la communauté universitaire.",
     "activites_principales": [
       "Conférences sur l'éthique et la paix",
       "Cercles de lecture",
@@ -371,7 +371,7 @@
     "sigle": "AEFD-IFOD",
     "categorie": "Amicale",
     "ufr": "IFOD",
-    "description": "Association de liaison et d'entraide pour les apprenants inscrits en formation ouverte et à distance.",
+    "description": "L'Amicale des Étudiants en Formation à Distance rassemble les apprenants de l'IFOD afin de favoriser l'entraide, la communication et le partage d'informations tout au long de leur parcours universitaire. Elle constitue un lien entre les étudiants, malgré la distance, et facilite les échanges autour des préoccupations pédagogiques et administratives. Grâce à ses rencontres et à ses espaces d'entraide en ligne, l'amicale encourage la collaboration, l'accompagnement mutuel et une meilleure intégration des apprenants dans la communauté de l'Université Gaston Berger.",
     "activites_principales": [
       "Sessions d'entraide en ligne",
       "Partage de guides administratifs",
