@@ -14,23 +14,27 @@ async function chargerAsso(){
     else
         compt.textContent = n + " association(s) trouvé(es)";
 }
-let tableau = [];
-/*for(let i=0;i<liste_association.length;i++)
-    tableau.push(i);*/
 const valeur_categorie = document.getElementById("cat");
 const valeur_ufr = document.getElementById("ufr");
 async function affichage(liste_association)
 {
     liste_cartes.innerHTML = "";
     n=0;
-    
+    let tableau_indices = [];
     for(let i=0;i<liste_association.length;i++)
+    tableau_indices.push(i);
+    if (tri === "nomA")
+        tableau_indices.sort((x, y) => liste_association[x].nom.localeCompare(liste_association[y].nom));
+    if (tri === "nomZ")
+        tableau_indices.sort((x, y) => liste_association[y].nom.localeCompare(liste_association[x].nom));
+        
+    for(let i=0;i<tableau_indices.length;i++)
     {
         if(valeur_categorie.value === "tlc" || valeur_categorie.value === liste_association[i].categorie)
         if(valeur_ufr.value === "Toutes UFR / Campus UGB" || valeur_ufr.value === liste_association[i].ufr)
         {
             n=n+1;
-            const asso = liste_association[i];
+            const asso = liste_association[tableau_indices[i]];
             const carte = document.createElement("div");
             carte.className = "carte";
             const logo = document.createElement("img")
@@ -95,7 +99,7 @@ async function affichage(liste_association)
             carte.appendChild(hori);
             carte.appendChild(date_membre);
             bouton.appendChild(carte);
-            bouton.onclick= function(){ouvrir(i)};
+            bouton.onclick= function(){ouvrir(tableau_indices[i])};
             bouton.className = "bouton"
             liste_cartes.appendChild(bouton);
         }
@@ -109,6 +113,7 @@ document.getElementById("reinitialiser");
 chargerAsso();
 document.getElementById("cat").addEventListener("change",chargerAsso);
 document.getElementById("ufr").addEventListener("change",chargerAsso);
+document.getElementById("tri").addEventListener("change",chargerAsso);
 document.getElementById("reinitialiser").addEventListener("click",function(){ 
     document.getElementById("cat").value = "tlc";
     document.getElementById("ufr").value = "Toutes UFR / Campus UGB";
