@@ -14,16 +14,20 @@ async function chargerAsso(){
     else
         compt.textContent = n + " association(s) trouvé(es)";
 }
-
+let tableau = [];
+/*for(let i=0;i<liste_association.length;i++)
+    tableau.push(i);*/
+const valeur_categorie = document.getElementById("cat");
+const valeur_ufr = document.getElementById("ufr");
 async function affichage(liste_association)
 {
     liste_cartes.innerHTML = "";
-    const valeur_categorie = document.getElementById("cat");
     n=0;
+    
     for(let i=0;i<liste_association.length;i++)
     {
-        
         if(valeur_categorie.value === "tlc" || valeur_categorie.value === liste_association[i].categorie)
+        if(valeur_ufr.value === "Toutes UFR / Campus UGB" || valeur_ufr.value === liste_association[i].ufr)
         {
             n=n+1;
             const asso = liste_association[i];
@@ -98,9 +102,19 @@ async function affichage(liste_association)
 
     }
 }
+document.getElementById("reinitialiser");
+
 
 
 chargerAsso();
+document.getElementById("cat").addEventListener("change",chargerAsso);
+document.getElementById("ufr").addEventListener("change",chargerAsso);
+document.getElementById("reinitialiser").addEventListener("click",function(){ 
+    document.getElementById("cat").value = "tlc";
+    document.getElementById("ufr").value = "Toutes UFR / Campus UGB";
+    document.getElementById("tri").value = "opd";
+    chargerAsso();
+});
 
 
 const grande_carte = document.getElementById("fenetre");
