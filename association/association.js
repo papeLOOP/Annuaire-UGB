@@ -16,18 +16,23 @@ async function chargerAsso(){
 }
 const valeur_categorie = document.getElementById("cat");
 const valeur_ufr = document.getElementById("ufr");
+const valeur_tri = document.getElementById("tri");
 async function affichage(liste_association)
 {
     liste_cartes.innerHTML = "";
     n=0;
     let tableau_indices = [];
     for(let i=0;i<liste_association.length;i++)
-    tableau_indices.push(i);
-    if (tri === "nomA")
+        tableau_indices.push(i);
+    if (valeur_tri.value === "nomA")
         tableau_indices.sort((x, y) => liste_association[x].nom.localeCompare(liste_association[y].nom));
-    if (tri === "nomZ")
+    if (valeur_tri.value === "nomZ")
         tableau_indices.sort((x, y) => liste_association[y].nom.localeCompare(liste_association[x].nom));
-        
+    if (valeur_tri.value === "nm")
+        tableau_indices.sort((x, y) => liste_association[y].nombre_membres-liste_association[x].nombre_membres);
+    if (valeur_tri.value === "date")
+        tableau_indices.sort((x, y) => liste_association[x].date_creation.localeCompare(liste_association[y].date_creation));
+
     for(let i=0;i<tableau_indices.length;i++)
     {
         if(valeur_categorie.value === "tlc" || valeur_categorie.value === liste_association[i].categorie)
