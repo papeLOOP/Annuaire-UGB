@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulaire</title>
     <link rel="stylesheet" href="formulaire.css">
+     <script src="formulaire.js"></script>
 </head>
 <body>
     <main class="conteneur">
@@ -15,7 +16,7 @@
             <p>Faites découvrir votre association aux étudiants du campus. La proposition reste visble dans cette session de démonstration.</p>
         </section>
         <section class="Cform">
-            <form id="formAsso">
+            <form id="formAsso" action="confirmation.html">
                     <div class="champ">
                         <label for="Nom">Nom de l'association *</label>
                         <input type="text" name="Nom" id="Nom" required placeholder="Ex. Club Informatique de l'UGB">
@@ -53,7 +54,7 @@
                     </div>
                     <div class="champ descrip">
                         <label for="descr">Description *</label>
-                        <textarea id="descr" maxlength="600" placeholder="Présentez l'association et ses activités..." required maxlength="600"></textarea>
+                        <textarea id="descr" minlength="30" maxlength="600" placeholder="Présentez l'association et ses activités..." required  oninput="this.nextElementSibling.firstElementChild.textContent = this.value.length" ></textarea>
 
                         <div class="compteur">
                             <span id="nbr">0</span>/600 caractères

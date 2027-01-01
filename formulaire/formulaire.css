@@ -109,14 +109,20 @@ body{
     border-top: 1px solid #e3e6ec;
     margin-bottom: 24px;
     margin: 8px 0 28px;
+    grid-column: 1 / -1;
+    margin: 8px 0 24px;
+    flex-basis: 100%;
 }
 
 .basForm{
+    grid-column: 1 / -1;
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 16px;
+    flex-direction: row;
 }
 
 .basForm p{
@@ -162,6 +168,7 @@ body{
         justify-content: center;
     }
 }
+
 
 
 @media screen and (min-width: 601px) and (max-width: 900px) {
