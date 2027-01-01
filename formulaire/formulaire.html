@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulaire</title>
     <link rel="stylesheet" href="formulaire.css">
-     <script src="formulaire.js"></script>
+    
 </head>
 <body>
     <main class="conteneur">
@@ -23,12 +23,12 @@
                     </div>
                     <div class="champ">
                         <label for="sigle">Sigle*</label>
-                        <input type="text" name="sigle" id="sigle" required placeholder="Ex CIUGB">
+                        <input type="text" name="sigle" id="sigle" required placeholder="Ex CIUGB" pattern="[A-Z-]+" title="Lettres majuscules uniquement">
                     </div>
                     <div class="champ">
                         <label for="Catégorie">Catégorie *</label>
-                        <select name="Catégorie" id="Catégorie">
-                            <option value="Selectionner">Sélectionner</option>
+                        <select name="Catégorie" id="Catégorie" required>
+                            <option value="">Sélectionner</option>
                             <option value="Scientifique">Scientifique</option>
                             <option value="Culturelle">Culturelle</option>
                             <option value="Sportive">Sportive</option>
@@ -39,8 +39,8 @@
                     </div>
                     <div class="champ">
                         <label for="ufr">UFR *</label>
-                        <select name="ufr" id="ufr">
-                            <option value="Selectionner">Sélectionner</option>
+                        <select name="ufr" id="ufr" required>
+                            <option value="">Sélectionner</option>
                             <option value="Sat">SAT</option>
                             <option value="SEFS">SEFS</option>
                             <option value="lsh">LSH</option>
@@ -54,7 +54,7 @@
                     </div>
                     <div class="champ descrip">
                         <label for="descr">Description *</label>
-                        <textarea id="descr" minlength="30" maxlength="600" placeholder="Présentez l'association et ses activités..." required  oninput="this.nextElementSibling.firstElementChild.textContent = this.value.length" ></textarea>
+                        <textarea id="descr" minlength="30" maxlength="600" placeholder="Présentez l'association et ses activités..." required  ></textarea>
 
                         <div class="compteur">
                             <span id="nbr">0</span>/600 caractères
@@ -66,7 +66,7 @@
                     </div>
                     <div class="champ">
                         <label for="tel">Téléphone du responsable *</label>
-                        <input type="tel" name="tel" id="tel" required placeholder="+221 77 000 00 00">
+                        <input type="tel" name="tel" id="tel" required  maxlength="17" value="+221" pattern="\+221 [0-9]{2} [0-9]{3} [0-9]{2} [0-9]{2}">
                     </div>
                     <div class="champ">
                         <label for="date">Date de Création *</label>
@@ -84,5 +84,6 @@
             </form>
         </section>
     </main>
+     <script src="formulaire.js"></script>
 </body>
 </html>
